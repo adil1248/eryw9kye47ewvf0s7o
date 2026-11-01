@@ -8,7 +8,7 @@
     <description>Two hosts read the self-improvement canon so you do not have to take it on faith. Each episode pulls together a stack of essays on one question about attention, habit, character or ambition, finds the through-line, and argues about where the advice breaks down. Ideas only: no gurus, no morning routines, no listener mail.</description>
     <language>en-us</language>
     <copyright>Second Nature</copyright>
-    <lastBuildDate>Mon, 26 Oct 2026 16:04:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 01 Nov 2026 02:24:52 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/eryw9kye47ewvf0s7o/cover.jpg</url>
@@ -111,6 +111,21 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://adil1248.github.io/eryw9kye47ewvf0s7o/episodes/optimization-trap-1.mp3" length="8467610" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>16. Habits, Craft, and Love Don't Build Themselves</title>
+      <link>https://adil1248.github.io/eryw9kye47ewvf0s7o/</link>
+      <guid isPermaLink="false">second-nature-natural-vs-deliberate-1-dd9e1b6c</guid>
+      <pubDate>Sun, 01 Nov 2026 02:18:49 +0000</pubDate>
+      <description>&lt;p&gt;The essays behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="http://www.artofmanliness.com/2013/07/22/family-culture/"&gt;Fathering With Intentionality: The Importance of Creating a Family Culture&lt;/a&gt; — artofmanliness.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.artofmanliness.com/2014/01/02/how-to-live-on-24-hours-a-day/"&gt;How to Live on 24 Hours a Day&lt;/a&gt; — artofmanliness.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.artofmanliness.com/2014/03/26/want-to-become-a-better-writer-copy-the-work-of-others/"&gt;Want to Become a Better Writer? Copy the Work of Others!&lt;/a&gt; — artofmanliness.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://thoughtcatalog.com/christine-stockton/2014/04/50-fun-cheap-dates-that-arent-netflix/"&gt;50 Fun, Cheap Dates (That Aren't Netflix)&lt;/a&gt; — thoughtcatalog.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.patheos.com/blogs/davewillis/the-best-marriage-advice-ever/"&gt;The best marriage advice ever.&lt;/a&gt; — patheos.com&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>The essays behind this episode.</p><ul><li><a href="http://www.artofmanliness.com/2013/07/22/family-culture/">Fathering With Intentionality: The Importance of Creating a Family Culture</a> — artofmanliness.com</li><li><a href="http://www.artofmanliness.com/2014/01/02/how-to-live-on-24-hours-a-day/">How to Live on 24 Hours a Day</a> — artofmanliness.com</li><li><a href="http://www.artofmanliness.com/2014/03/26/want-to-become-a-better-writer-copy-the-work-of-others/">Want to Become a Better Writer? Copy the Work of Others!</a> — artofmanliness.com</li><li><a href="http://thoughtcatalog.com/christine-stockton/2014/04/50-fun-cheap-dates-that-arent-netflix/">50 Fun, Cheap Dates (That Aren't Netflix)</a> — thoughtcatalog.com</li><li><a href="http://www.patheos.com/blogs/davewillis/the-best-marriage-advice-ever/">The best marriage advice ever.</a> — patheos.com</li></ul>]]></content:encoded>
+      <itunes:title>16. Habits, Craft, and Love Don't Build Themselves</itunes:title>
+      <itunes:summary>&lt;p&gt;The essays behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="http://www.artofmanliness.com/2013/07/22/family-culture/"&gt;Fathering With Intentionality: The Importance of Creating a Family Culture&lt;/a&gt; — artofmanliness.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.artofmanliness.com/2014/01/02/how-to-live-on-24-hours-a-day/"&gt;How to Live on 24 Hours a Day&lt;/a&gt; — artofmanliness.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.artofmanliness.com/2014/03/26/want-to-become-a-better-writer-copy-the-work-of-others/"&gt;Want to Become a Better Writer? Copy the Work of Others!&lt;/a&gt; — artofmanliness.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://thoughtcatalog.com/christine-stockton/2014/04/50-fun-cheap-dates-that-arent-netflix/"&gt;50 Fun, Cheap Dates (That Aren't Netflix)&lt;/a&gt; — thoughtcatalog.com&lt;/li&gt;&lt;li&gt;&lt;a href="http://www.patheos.com/blogs/davewillis/the-best-marriage-advice-ever/"&gt;The best marriage advice ever.&lt;/a&gt; — patheos.com&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Second Nature</itunes:author>
+      <itunes:duration>796</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/eryw9kye47ewvf0s7o/episodes/natural-vs-deliberate-1.mp3" length="9563522" type="audio/mpeg"/>
     </item>
     <item>
       <title>7. Men in Retreat: Presence, Community, and Fatherhood</title>
