@@ -8,7 +8,7 @@
     <description>Two hosts read the self-improvement canon so you do not have to take it on faith. Each episode pulls together a stack of essays on one question about attention, habit, character or ambition, finds the through-line, and argues about where the advice breaks down. Ideas only: no gurus, no morning routines, no listener mail.</description>
     <language>en-us</language>
     <copyright>Second Nature</copyright>
-    <lastBuildDate>Sun, 27 Dec 2026 01:00:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 16:37:40 +0000</lastBuildDate>
     <generator>rss.py</generator>
     <image>
       <url>https://adil1248.github.io/eryw9kye47ewvf0s7o/cover.jpg</url>
@@ -231,6 +231,21 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
       <enclosure url="https://adil1248.github.io/eryw9kye47ewvf0s7o/episodes/influence-manipulation.mp3" length="9003016" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>19. The Empty Minutes We Keep Erasing</title>
+      <link>https://adil1248.github.io/eryw9kye47ewvf0s7o/</link>
+      <guid isPermaLink="false">second-nature-empty-minutes-fbb2510b</guid>
+      <pubDate>Sun, 27 Dec 2026 16:29:16 +0000</pubDate>
+      <description>&lt;p&gt;The essays behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.psychologytoday.com/us/blog/tracking-wonder/202206/the-unexpected-value-boredom-well-being-and-creativity"&gt;The Unexpected Value of Boredom for Well-Being and Creativity&lt;/a&gt; — psychologytoday.com&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2022.774731/full"&gt;Benefits of Mind Wandering for Learning in School Through Its Positive Effects on Creativity&lt;/a&gt; — frontiersin.org&lt;/li&gt;&lt;/ul&gt;</description>
+      <content:encoded><![CDATA[<p>The essays behind this episode.</p><ul><li><a href="https://www.psychologytoday.com/us/blog/tracking-wonder/202206/the-unexpected-value-boredom-well-being-and-creativity">The Unexpected Value of Boredom for Well-Being and Creativity</a> — psychologytoday.com</li><li><a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2022.774731/full">Benefits of Mind Wandering for Learning in School Through Its Positive Effects on Creativity</a> — frontiersin.org</li></ul>]]></content:encoded>
+      <itunes:title>19. The Empty Minutes We Keep Erasing</itunes:title>
+      <itunes:summary>&lt;p&gt;The essays behind this episode.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://www.psychologytoday.com/us/blog/tracking-wonder/202206/the-unexpected-value-boredom-well-being-and-creativity"&gt;The Unexpected Value of Boredom for Well-Being and Creativity&lt;/a&gt; — psychologytoday.com&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2022.774731/full"&gt;Benefits of Mind Wandering for Learning in School Through Its Positive Effects on Creativity&lt;/a&gt; — frontiersin.org&lt;/li&gt;&lt;/ul&gt;</itunes:summary>
+      <itunes:author>Second Nature</itunes:author>
+      <itunes:duration>754</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://adil1248.github.io/eryw9kye47ewvf0s7o/episodes/empty-minutes.mp3" length="9060076" type="audio/mpeg"/>
     </item>
     <item>
       <title>5. The Work of Staying Close</title>
